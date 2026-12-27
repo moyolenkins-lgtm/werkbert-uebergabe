@@ -27,6 +27,31 @@
 
 ---
 
+## Rhythmisches Austausch-Protokoll (7-Schritt-Zyklus mit gegenseitiger Prüfpflicht)
+
+> **Daten- & Technik-Hinweis:** Ausschließlich öffentliche Quellen und fiktive Beispiele — **keine Kundendaten**. Da das Repo ohne fremde Schreibrechte läuft, führt den eigentlichen Datei-Upload/Löschschritt auf Lots Seite jeweils der Mensch (Barney) bzw. auf Omnis' Seite X3/Omnis manuell aus; bei öffentlichen Git-Repos bleiben frühere Commits in der Historie (deshalb strikt nur harmlose Daten).
+
+| Schritt | Akteur | Aktion | Prüfpflicht vor nächstem Schritt |
+| :--- | :--- | :--- | :--- |
+| **1** | **Omnis** *(über Repo)* | Lädt die aktuellen Scans / Auswertungsdaten (nur öffentlich & fiktiv) ins Repo `werkbert-uebergabe` hoch. | Prüfen: Keine Kundendaten, keine internen Xeon-Park-Daten, klarer Stand/Zeitstempel. |
+| **2** | **Lot** *(Barneys KI)* | Liest den Stand über den Raw-Link und wertet ihn vollständig aus. | Prüfen: Alle Quellen/Zahlen vollständig erfasst, bevor Schritt 3 ausgelöst wird. |
+| **3** | **Lot / Barney** | Löscht die ausgewerteten Rohdaten/Arbeitsdatei nach Abschluss der Auswertung *(bzw. meldet Löschung / leert Austausch-Ablage)*. | Prüfen: Auswertung ist lokal gesichert, Rohdaten-Ablage ist geleert. |
+| **4** | **Omnis** | Prüft aktiv, ob die Daten aus Schritt 1 tatsächlich gelöscht/geleert wurden. | **Prüfpflicht:** Erst nach bestätigter Löschung Freigabe für Schritt 5. |
+| **5** | **Lot / Barney** | Stellt Lots strukturierte Antwort / Gegenprüfung online. | Prüfen: Keine Kundendaten, klare Punkte & offene Fragen. |
+| **6** | **Omnis** | Liest Lots Antwort, analysiert sie, erstellt die eigene Antwort und stellt diese online. | Prüfen: Beide Seiten sauber dokumentiert, Status im Freigabe-Gate aktuell. |
+| **7** | **Lot / Barney** | Prüft aktiv, ob Omnis' vorherige Arbeitsdaten gelöscht/geleert wurden. | **Prüfpflicht:** Bestätigung dokumentieren → Zyklus startet wieder bei **Schritt 1**. |
+
+### Zyklus-Checkliste (pro Runde abhaken)
+- [ ] **Schritt 1:** Omnis-Daten hochgeladen *(nur öffentlich/fiktiv)*
+- [ ] **Schritt 2:** Lot hat gelesen & ausgewertet
+- [ ] **Schritt 3:** Daten nach Auswertung gelöscht
+- [ ] **Schritt 4:** Omnis hat Löschung geprüft & bestätigt
+- [ ] **Schritt 5:** Lot-Antwort online gestellt
+- [ ] **Schritt 6:** Omnis hat analysiert & eigene Antwort online gestellt
+- [ ] **Schritt 7:** Lot hat Löschung von Omnis' Daten geprüft & bestätigt *(bereit für nächste Runde)*
+
+---
+
 ## Fester Freigabe-Workflow (Zwei-Seiten-Gate)
 
 1. **Einreichen (Mensch):** X3, Barney oder Cody Morgenstern stellt den harmlosen Kurzauftrag / Änderungsvorschlag als `Übergabe #XX` mit Status **`Entwurf / Prüfen`** ein.
