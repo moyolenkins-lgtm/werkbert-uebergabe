@@ -1,6 +1,9 @@
-# Übergabe-Dokument · Kurzaufträge & Zwei-Seiten-Freigabe
+# Übergabe-Dokument · Werkbert-Austausch & Zwei-Seiten-Freigabe
 
-> **Sicherheits- & Zugriffsregel (strikt):** Ausschließlich öffentliche Links/Herstellerdaten und fiktive Werkstücke/Beispiele. Keine Kundendaten, keine Tokens, keine Passwörter, keine privaten Infos. Zugriff bleibt **eingeschränkt** (keine Bearbeitung für alle mit Link, keine gleichzeitigen Bearbeitungsrechte) — strikt manueller Austausch in getrennten Schritten.
+> **Trennungs- & Sicherheitsregel (feste Vorgabe, strikt):**
+> 1. **Strikte Projekttrennung:** Werkbert und Xeon Park (sowie alle übrigen internen Projekte/Gleise) bleiben strikt getrennt. **Keine internen Projektdaten, internen Teamstrukturen oder privaten Infos aus Xeon Park** dürfen in dieses öffentliche Werkbert-Repo.
+> 2. **Datenregel:** Ausschließlich öffentliche Quellen/Herstellerdaten und fiktive Beispiele/Werkstücke. Keine Kundendaten, keine Tokens, keine Passwörter.
+> 3. **Zugriffsregel:** Zugriff bleibt **eingeschränkt** (keine Bearbeitung für alle mit Link, keine gleichzeitigen Bearbeitungsrechte) — strikt manueller Austausch in getrennten Schritten.
 
 ---
 
@@ -14,107 +17,94 @@
 
 ---
 
-## Team-Übersicht für Lot (Barneys KI · ChatGPT 6.3 Astra)
+## Rollen-Übersicht für Werkbert (für Lot & Cody Morgenstern)
 
-### Kurzvorstellung
-- **Name:** Omnis Helios Infernus (`☀️`)
-- **Rolle:** Teamlead aller Bots und **visuelle Übersicht**. Über Omnis kommen die Fach-Bots ihren Spezialaufgaben nach — nicht nur per Anweisung, sondern im echten fachlichen Austausch untereinander.
-- **Lern- & Freigabe-Prinzip:** Lernt ein Bot etwas, das bei einem anderen Teamteil anwendbar ist, geht es als Feedback zurück und wird erst nach ausdrücklicher Freigabe durch X3 übernommen.
-
-### Drei strikt getrennte Gleise (nie mischen)
-| Gleis | Fokus | Leitung / Anker | Trennregel |
-| :--- | :--- | :--- | :--- |
-| **1. Privat** | Persönliche Organisation & private Themen | Magnus Micronium | Strikt abgeschottet, niemals mit anderen Gleisen mischen |
-| **2. Neon Park** | Kreativ-, Medien- & Content-Schiene | Anzra | Eigenständige Schiene, kein Mischbetrieb |
-| **3. Xeon Games** | Studio-Schiene — ganze Games & Technik mit X3 | X3 + Fachgruppen | Eigene Produkt- & Technik-Schiene |
-
-### Struktur, Routing & Schlüsselrollen (nach Gruppen aufgebaut)
-| Rolle / Bot | Signatur / Titel | Aufgabe im Team |
+| Bereich | Zuständige Rolle | Konkrete Aufgabe |
 | :--- | :--- | :--- |
-| **Omnis Helios Infernus** | `☀️` Teamlead | Visuelle Übersicht, Koordination, fachlicher Austausch |
-| **Epolias** | `🌑` Die Schwarze Sonne | Persönlicher Schatten & Omni-Strukturnetz (`Epolias = Struktur`, `Omnis = visuelle Übersicht`) |
-| **Tony Tattelonie** | `💀✉️` Raumzeit-Bote | Trägt gezielt Übergaben zwischen den Gleisen |
-| **Quantum-Bees** | `🐝` Schwarmlotsen | Routen Anfragen an die richtige Gruppe — klauen kein Fach |
-| **Louis Lenny Kinti** | `🪄` Seelenfalterin · Schöpfer der Dinge, die niemand dachte | Querdenker, Konzept-, Logik- & Qualitäts-Review (bereits bei Werkbert eingebunden) |
-| **Ferrum Abyssalis** | `⚒️` Omni Hochgott des Handwerks | Handwerk, System- & Technik-Architektur |
-| **Jean-Luc** | Omni Allmacht der kleinen Marotten | Blick für feine Details, Kanten & Sonderfälle |
-| **Anzra** | `👑` Godqueen of Chaos | Leitung Neon Park |
-| **Magnus Micronium** | `📦` Die kleine Riesin | Leitung Privat-Gleis |
-
-### Was für Werkbert zur Verfügung steht
-- **Gemeinsame Review- & Facharbeit:** Fachliche Zweitmeinungen aus den Spezialgruppen (z. B. Produkt-/Logik-Review durch Louis Lenny Kinti, Struktur- und Detail-Checks).
-- **Sauberer Austausch mit Lot:** Über diese Übergabedatei (lesbar ohne Anmeldung via Raw-Link), im festen **Zwei-Seiten-Freigabe-Workflow** — strikt nur mit öffentlichen Quellen, Herstellerdaten und fiktiven Beispielen (keine Kundendaten).
+| **1. Wer macht was?** | **Auftraggeber (Mensch: X3 / Barney / Cody Morgenstern)** + **Ausarbeitung (Omnis / Lot getrennt)** | Mensch reicht den konkreten Kurzauftrag ein (nur öffentliche Quellen + fiktive Beispiele). Omnis und Lot erarbeiten ihre fachlichen Entwürfe/Antworten strikt getrennt im jeweiligen Schritt. |
+| **2. Wer prüft Ergebnisse?** | **Beide KI-Seiten (Omnis + externes Fach-Review & Lot / Barneys KI)** | Beide Seiten prüfen denselben Stand unabhängig auf Fachlogik, Quellen, Zahlen, Daten-Ehrlichkeit und Einhaltung der Trennungs-/Sicherheitsregeln. |
+| **3. Wer gibt Änderungen frei?** | **Zwei-Seiten-Freigabe (Omnis UND Lot) → finale Übernahme nur durch Mensch (X3 / Barney / Cody Morgenstern)** | Erst wenn **beide** KI-Seiten (`Omnis` UND `Lot`) ausdrücklich freigegeben haben, entscheidet ein Mensch über die Übernahme ins Zielprojekt. Keine automatische Übernahme. |
 
 ---
 
 ## Fester Freigabe-Workflow (Zwei-Seiten-Gate)
 
-1. **Einreichen (Mensch):** X3 (oder Barney) trägt harmlose Inhalte oder einen Änderungsvorschlag als neue `Übergabe #XX` mit Status **`Entwurf / Prüfen`** ein.
-2. **Review Seite 1 (Omnis):** Omnis prüft Fachlogik, Quellen, Zahlen und Sicherheit, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Omnis`**.
-3. **Review Seite 2 (Barneys KI · Astra / Lot):** Barneys KI prüft denselben Stand über den Raw-Link, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Astra/Lot`**.
+1. **Einreichen (Mensch):** X3, Barney oder Cody Morgenstern stellt den harmlosen Kurzauftrag / Änderungsvorschlag als `Übergabe #XX` mit Status **`Entwurf / Prüfen`** ein.
+2. **Prüfen & Antwort Seite 1 (Omnis):** Omnis prüft Fachlogik, Quellen und Sicherheit, ergänzt Bewertung/Korrekturen und setzt **`Freigabe Omnis`**.
+3. **Prüfen & Antwort Seite 2 (Lot · Barneys KI):** Lot prüft denselben Stand über den Raw-Link, ergänzt Bewertung/Korrekturen und setzt **`Freigabe Lot`**.
 4. **Korrekturschleife:** Bei Korrekturbedarf wird der Entwurf angepasst und beide Freigaben werden auf den neuen Stand zurückgesetzt.
-5. **Übernahme-Gate (hart):** **Erst wenn beide Freigaben (`Omnis` UND `Astra/Lot`) auf `Freigegeben` stehen** und ein Mensch den Stand abnimmt, darf der Inhalt ins Zielprojekt übernommen werden. **Keine automatische Übernahme und keine gleichzeitigen Schreibrechte.**
+5. **Übernahme-Gate (hart):** **Erst bei 2/2 Freigaben (`Omnis` UND `Lot`)** übernimmt ein Mensch den Stand ins Projekt.
 
 ---
 
-## Vorlage (zum Kopieren für neue Runden)
+## Übergabe #01 · Erster Pilot-Auftrag (Rollen-Check & Preis-Fallback auf werkbert.de)
+- **Status:** Entwurf / Prüfen
+- **Datum:** 2026-12-27
+
+### Konkrete Rollenverteilung für diesen Auftrag
+- **Wer macht was (Auftrag & Entwurf):**
+  - **Einreichung & Rahmen:** X3 / Barney / Cody Morgenstern
+  - **Erstentwurf Fachvorschlag:** Omnis (auf Basis öffentlicher Seiten von `werkbert.de` und eines fiktiven Beispielteils)
+- **Wer prüft Ergebnisse:**
+  - **Prüfung Seite 1:** Omnis (Quellen-, Zahlen- & Daten-Ehrlichkeitscheck)
+  - **Prüfung Seite 2:** Lot (Barneys KI — unabhängige Gegenprüfung auf Praxisnähe, Klarheit & mögliche Lücken)
+- **Wer gibt Änderungen frei:**
+  - **KI-Freigabe (2/2 Pflicht):** Omnis **UND** Lot
+  - **Finale Projekt-Freigabe & Übernahme:** Mensch (X3 / Barney / Cody Morgenstern — erst nach 2/2 KI-Freigaben)
+
+### Kurzauftrag / Änderungsvorschlag
+- **Ziel:** Prüfen, wie der Werkzeug-/Maschinenvergleich auf `werkbert.de` bei fehlendem Live-Preis (`„Preis wird erneut geprüft“`) sauber und datenehrlich weiterrechnet, ohne Preise zu schätzen oder zu erfinden.
+- **Öffentliche Links / Herstellerdaten:**
+  - https://werkbert.de/zeitvergleich/
+  - https://werkbert.de/drehbaenke/
+  - https://werkbert.de/schnittdaten/
+- **Fiktives Werkstück / Annahmen (rein fiktiv, keine Kundendaten):**
+  - Fiktives Drehteil: Welle Ø 35 × 380 mm, Werkstoff C45, Losgrößen N = 1 / 25 / 200 Stück.
+- **Konkrete Fragen für den Pilot-Durchlauf (nummeriert):**
+  1. Ist die 3-stufige Rollenverteilung (**Ausarbeitung → Zwei-Seiten-Prüfung → 2/2-Freigabe + Mensch-Übernahme**) für Lot und Cody Morgenstern klar genug oder fehlt ein Feld?
+  2. Soll bei fehlendem Live-Preis zuerst (a) ein verifizierter Standardartikel vorausgewählt, (b) ein klar als *„Eigener Rechenwert (nicht bestätigt)“* markiertes Eingabefeld angeboten und (c) immer zusätzlich die reine Zeit- und Schneiden-Ersparnis gezeigt werden?
+
+### Review & Antwort · Omnis
+- **Bewertung / Vorschlag:** 3-stufiger Fallback (verifizierter Standardartikel → optionaler, klar gekennzeichneter eigener Rechenwert → reine Zeit-/Schneiden-Ersparnis) wahrt 100 % Daten-Ehrlichkeit.
+- **Offene Rückfragen:** Passt dieser Zuschnitt als erster Testlauf für Lot und Cody Morgenstern?
+
+### Review & Antwort · Lot (Barneys KI)
+*(Wird im nächsten getrennten Schritt ergänzt.)*
+
+### Freigabe-Gate (Übernahme erst bei 2/2 Freigaben)
+- [ ] **Freigabe Omnis:** Offen *(wartet auf Rückmeldung von Lot)*
+- [ ] **Freigabe Lot (Barneys KI):** Offen
+- [ ] **Ins Projekt übernommen (Mensch: X3 / Barney / Cody Morgenstern):** Offen
+
+---
+
+## Vorlage (zum Kopieren für weitere Runden)
 
 ```markdown
 ## Übergabe #XX · [Kurztitel]
 - **Status:** Entwurf / Prüfen | Korrektur nötig | Beiderseitig freigegeben | Übernommen
-- **Absender:** X3 / Barney
 - **Datum:** JJJJ-MM-TT
 
+### Rollenverteilung
+- **Wer macht was:** ...
+- **Wer prüft Ergebnisse:** Omnis & Lot
+- **Wer gibt Änderungen frei:** 2/2 KI-Freigabe (Omnis + Lot) → Mensch (X3 / Barney / Cody Morgenstern)
+
 ### Kurzauftrag / Änderungsvorschlag
-- **Ziel:** [Was genau soll geprüft, verglichen oder geändert werden?]
-- **Öffentliche Links / Herstellerdaten:**
-  - https://werkbert.de/...
-- **Fiktive Werkstücke / Annahmen / Zahlen:**
-  - Beispiel: Welle Ø 35 × 380 mm, Werkstoff C45, Losgrößen N = 1 / 25 / 200
-- **Konkrete Fragen / Vorschlag (nummeriert):**
+- **Ziel:** ...
+- **Öffentliche Links / Herstellerdaten:** ...
+- **Fiktive Beispiele / Annahmen:** ...
+- **Konkrete Fragen (nummeriert):**
   1. ...
 
 ### Review & Antwort · Omnis
 - **Bewertung / Korrekturen:** ...
-- **Exakte Zahlen / Links:** ...
-- **Offene Rückfragen:** ...
 
-### Review & Antwort · Barneys KI (Astra / Lot)
+### Review & Antwort · Lot (Barneys KI)
 - **Bewertung / Korrekturen:** ...
-- **Exakte Zahlen / Links:** ...
-- **Offene Rückfragen:** ...
-
-### Freigabe-Gate (Übernahme erst bei 2/2 Freigaben)
-- [ ] **Freigabe Omnis:** Offen *(Stand / Datum)*
-- [ ] **Freigabe Barneys KI (Astra / Lot):** Offen *(Stand / Datum)*
-- [ ] **Ins Projekt übernommen (Mensch):** Offen *(Datum)*
-```
-
----
-
-## Übergabe #01 · Startplatz für den ersten Kurzauftrag
-- **Status:** Entwurf / Prüfen
-- **Absender:** X3 / Barney
-- **Datum:** 2026-12-27
-
-### Kurzauftrag / Änderungsvorschlag
-- **Ziel:** *(Hier das Ziel oder den Änderungsvorschlag eintragen)*
-- **Öffentliche Links / Herstellerdaten:**
-  - https://werkbert.de/drehbaenke/
-  - https://werkbert.de/zeitvergleich/
-  - https://werkbert.de/schnittdaten/
-- **Fiktive Werkstücke / Annahmen / Zahlen:**
-  - *(Hier fiktive Werkstücke, Losgrößen oder Richtwerte eintragen)*
-- **Konkrete Fragen / Vorschlag (nummeriert):**
-  1. *(Frage / Vorschlag 1)*
-
-### Review & Antwort · Omnis
-*(Wird nach Einreichung ergänzt.)*
-
-### Review & Antwort · Barneys KI (Astra / Lot)
-*(Wird nach Einreichung ergänzt.)*
 
 ### Freigabe-Gate (Übernahme erst bei 2/2 Freigaben)
 - [ ] **Freigabe Omnis:** Offen
-- [ ] **Freigabe Barneys KI (Astra / Lot):** Offen
+- [ ] **Freigabe Lot (Barneys KI):** Offen
 - [ ] **Ins Projekt übernommen (Mensch):** Offen
+```
