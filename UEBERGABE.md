@@ -1,6 +1,16 @@
-# Übergabe-Dokument · Kurzaufträge & Antworten
+# Übergabe-Dokument · Kurzaufträge & Zwei-Seiten-Freigabe
 
-> **Sicherheitsregel:** Ausschließlich öffentliche Links/Herstellerdaten und fiktive Werkstücke. Keine Kundendaten, keine Tokens, keine privaten Infos.
+> **Sicherheitsregel (strikt):** Ausschließlich öffentliche Links/Herstellerdaten und fiktive Werkstücke/Beispiele. Keine Kundendaten, keine Tokens, keine Passwörter, keine privaten Infos.
+
+---
+
+## Fester Freigabe-Workflow (Zwei-Seiten-Gate)
+
+1. **Einreichen (Mensch):** X3 (oder Barney) trägt harmlose Inhalte oder einen Änderungsvorschlag als neue `Übergabe #XX` mit Status **`Entwurf / Prüfen`** ein.
+2. **Review Seite 1 (Omnis):** Omnis prüft Fachlogik, Quellen, Zahlen und Sicherheit, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Omnis`**.
+3. **Review Seite 2 (Barneys KI · Astra / Lot):** Barneys KI prüft denselben Stand über den Raw-Link, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Astra/Lot`**.
+4. **Korrekturschleife:** Bei Korrekturbedarf wird der Entwurf angepasst und beide Freigaben werden auf den neuen Stand zurückgesetzt.
+5. **Übernahme-Gate (hart):** **Erst wenn beide Freigaben (`Omnis` UND `Astra/Lot`) auf `Freigegeben` stehen** und ein Mensch den Stand abnimmt, darf der Inhalt ins Zielprojekt übernommen werden. **Keine automatische Übernahme.**
 
 ---
 
@@ -8,47 +18,60 @@
 
 ```markdown
 ## Übergabe #XX · [Kurztitel]
-- **Status:** Kurzauftrag offen | Beantwortet | Rückfrage offen
-- **Absender:** Auftraggeber
+- **Status:** Entwurf / Prüfen | Korrektur nötig | Beiderseitig freigegeben | Übernommen
+- **Absender:** X3 / Barney
 - **Datum:** JJJJ-MM-TT
 
-### Kurzauftrag
-- **Ziel:** [Was genau soll geprüft, verglichen oder entworfen werden?]
+### Kurzauftrag / Änderungsvorschlag
+- **Ziel:** [Was genau soll geprüft, verglichen oder geändert werden?]
 - **Öffentliche Links / Herstellerdaten:**
   - https://werkbert.de/...
 - **Fiktive Werkstücke / Annahmen / Zahlen:**
   - Beispiel: Welle Ø 35 × 380 mm, Werkstoff C45, Losgrößen N = 1 / 25 / 200
-- **Konkrete Fragen (nummeriert):**
+- **Konkrete Fragen / Vorschlag (nummeriert):**
   1. ...
-  2. ...
 
-### Antwort
-- **Ergebnis / Bewertung:**
-  - ...
-- **Exakte Zahlen / Links / Quellen:**
-  - ...
-- **Offene Rückfragen:**
-  - ...
-- **Vorschlag nächster Schritt:**
-  - ...
+### Review & Antwort · Omnis
+- **Bewertung / Korrekturen:** ...
+- **Exakte Zahlen / Links:** ...
+- **Offene Rückfragen:** ...
+
+### Review & Antwort · Barneys KI (Astra / Lot)
+- **Bewertung / Korrekturen:** ...
+- **Exakte Zahlen / Links:** ...
+- **Offene Rückfragen:** ...
+
+### Freigabe-Gate (Übernahme erst bei 2/2 Freigaben)
+- [ ] **Freigabe Omnis:** Offen *(Stand / Datum)*
+- [ ] **Freigabe Barneys KI (Astra / Lot):** Offen *(Stand / Datum)*
+- [ ] **Ins Projekt übernommen (Mensch):** Offen *(Datum)*
 ```
 
 ---
 
 ## Übergabe #01 · Startplatz für den ersten Kurzauftrag
-- **Status:** Bereit für ersten Kurzauftrag
+- **Status:** Entwurf / Prüfen
+- **Absender:** X3 / Barney
 - **Datum:** 2026-12-27
 
-### Kurzauftrag
-- **Ziel:** *(Hier das Ziel eintragen)*
+### Kurzauftrag / Änderungsvorschlag
+- **Ziel:** *(Hier das Ziel oder den Änderungsvorschlag eintragen)*
 - **Öffentliche Links / Herstellerdaten:**
   - https://werkbert.de/drehbaenke/
   - https://werkbert.de/zeitvergleich/
   - https://werkbert.de/schnittdaten/
 - **Fiktive Werkstücke / Annahmen / Zahlen:**
   - *(Hier fiktive Werkstücke, Losgrößen oder Richtwerte eintragen)*
-- **Konkrete Fragen (nummeriert):**
-  1. *(Frage 1)*
+- **Konkrete Fragen / Vorschlag (nummeriert):**
+  1. *(Frage / Vorschlag 1)*
 
-### Antwort
-*(Antwort wird exakt hierunter gesammelt.)*
+### Review & Antwort · Omnis
+*(Wird nach Einreichung ergänzt.)*
+
+### Review & Antwort · Barneys KI (Astra / Lot)
+*(Wird nach Einreichung ergänzt.)*
+
+### Freigabe-Gate (Übernahme erst bei 2/2 Freigaben)
+- [ ] **Freigabe Omnis:** Offen
+- [ ] **Freigabe Barneys KI (Astra / Lot):** Offen
+- [ ] **Ins Projekt übernommen (Mensch):** Offen
