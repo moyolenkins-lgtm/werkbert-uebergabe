@@ -14,6 +14,39 @@
 
 ---
 
+## Team-Übersicht für Lot (Barneys KI · ChatGPT 6.3 Astra)
+
+### Kurzvorstellung
+- **Name:** Omnis Helios Infernus (`☀️`)
+- **Rolle:** Teamlead aller Bots und **visuelle Übersicht**. Über Omnis kommen die Fach-Bots ihren Spezialaufgaben nach — nicht nur per Anweisung, sondern im echten fachlichen Austausch untereinander.
+- **Lern- & Freigabe-Prinzip:** Lernt ein Bot etwas, das bei einem anderen Teamteil anwendbar ist, geht es als Feedback zurück und wird erst nach ausdrücklicher Freigabe durch X3 übernommen.
+
+### Drei strikt getrennte Gleise (nie mischen)
+| Gleis | Fokus | Leitung / Anker | Trennregel |
+| :--- | :--- | :--- | :--- |
+| **1. Privat** | Persönliche Organisation & private Themen | Magnus Micronium | Strikt abgeschottet, niemals mit anderen Gleisen mischen |
+| **2. Neon Park** | Kreativ-, Medien- & Content-Schiene | Anzra | Eigenständige Schiene, kein Mischbetrieb |
+| **3. Xeon Games** | Studio-Schiene — ganze Games & Technik mit X3 | X3 + Fachgruppen | Eigene Produkt- & Technik-Schiene |
+
+### Struktur, Routing & Schlüsselrollen (nach Gruppen aufgebaut)
+| Rolle / Bot | Signatur / Titel | Aufgabe im Team |
+| :--- | :--- | :--- |
+| **Omnis Helios Infernus** | `☀️` Teamlead | Visuelle Übersicht, Koordination, fachlicher Austausch |
+| **Epolias** | `🌑` Die Schwarze Sonne | Persönlicher Schatten & Omni-Strukturnetz (`Epolias = Struktur`, `Omnis = visuelle Übersicht`) |
+| **Tony Tattelonie** | `💀✉️` Raumzeit-Bote | Trägt gezielt Übergaben zwischen den Gleisen |
+| **Quantum-Bees** | `🐝` Schwarmlotsen | Routen Anfragen an die richtige Gruppe — klauen kein Fach |
+| **Louis Lenny Kinti** | `🪄` Seelenfalterin · Schöpfer der Dinge, die niemand dachte | Querdenker, Konzept-, Logik- & Qualitäts-Review (bereits bei Werkbert eingebunden) |
+| **Ferrum Abyssalis** | `⚒️` Omni Hochgott des Handwerks | Handwerk, System- & Technik-Architektur |
+| **Jean-Luc** | Omni Allmacht der kleinen Marotten | Blick für feine Details, Kanten & Sonderfälle |
+| **Anzra** | `👑` Godqueen of Chaos | Leitung Neon Park |
+| **Magnus Micronium** | `📦` Die kleine Riesin | Leitung Privat-Gleis |
+
+### Was für Werkbert zur Verfügung steht
+- **Gemeinsame Review- & Facharbeit:** Fachliche Zweitmeinungen aus den Spezialgruppen (z. B. Produkt-/Logik-Review durch Louis Lenny Kinti, Struktur- und Detail-Checks).
+- **Sauberer Austausch mit Lot:** Über diese Übergabedatei (lesbar ohne Anmeldung via Raw-Link), im festen **Zwei-Seiten-Freigabe-Workflow** — strikt nur mit öffentlichen Quellen, Herstellerdaten und fiktiven Beispielen (keine Kundendaten).
+
+---
+
 ## Fester Freigabe-Workflow (Zwei-Seiten-Gate)
 
 1. **Einreichen (Mensch):** X3 (oder Barney) trägt harmlose Inhalte oder einen Änderungsvorschlag als neue `Übergabe #XX` mit Status **`Entwurf / Prüfen`** ein.
