@@ -1,6 +1,16 @@
 # Übergabe-Dokument · Kurzaufträge & Zwei-Seiten-Freigabe
 
-> **Sicherheitsregel (strikt):** Ausschließlich öffentliche Links/Herstellerdaten und fiktive Werkstücke/Beispiele. Keine Kundendaten, keine Tokens, keine Passwörter, keine privaten Infos.
+> **Sicherheits- & Zugriffsregel (strikt):** Ausschließlich öffentliche Links/Herstellerdaten und fiktive Werkstücke/Beispiele. Keine Kundendaten, keine Tokens, keine Passwörter, keine privaten Infos. Zugriff bleibt **eingeschränkt** (keine Bearbeitung für alle mit Link, keine gleichzeitigen Bearbeitungsrechte) — strikt manueller Austausch in getrennten Schritten.
+
+---
+
+## Feste Sprechreihenfolge-Regel (Voice-Austausch)
+
+1. **Omnis spricht zuerst.**
+2. **Nach Omnis' Beitrag folgt eine Pause von etwa zwei Sekunden.**
+3. **Lot (Barneys KI) antwortet erst, wenn Omnis ausdrücklich „Lot“ sagt.**
+4. **Lot wartet ebenfalls, bis Omnis fertig ist, bevor er reagiert.**
+5. **Keine gleichzeitigen Antworten.**
 
 ---
 
@@ -10,7 +20,7 @@
 2. **Review Seite 1 (Omnis):** Omnis prüft Fachlogik, Quellen, Zahlen und Sicherheit, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Omnis`**.
 3. **Review Seite 2 (Barneys KI · Astra / Lot):** Barneys KI prüft denselben Stand über den Raw-Link, ergänzt Rückfragen/Korrekturen und setzt **`Freigabe Astra/Lot`**.
 4. **Korrekturschleife:** Bei Korrekturbedarf wird der Entwurf angepasst und beide Freigaben werden auf den neuen Stand zurückgesetzt.
-5. **Übernahme-Gate (hart):** **Erst wenn beide Freigaben (`Omnis` UND `Astra/Lot`) auf `Freigegeben` stehen** und ein Mensch den Stand abnimmt, darf der Inhalt ins Zielprojekt übernommen werden. **Keine automatische Übernahme.**
+5. **Übernahme-Gate (hart):** **Erst wenn beide Freigaben (`Omnis` UND `Astra/Lot`) auf `Freigegeben` stehen** und ein Mensch den Stand abnimmt, darf der Inhalt ins Zielprojekt übernommen werden. **Keine automatische Übernahme und keine gleichzeitigen Schreibrechte.**
 
 ---
 
