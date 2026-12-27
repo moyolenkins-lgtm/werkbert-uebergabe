@@ -1,5 +1,7 @@
 # Übergabe-Dokument · Werkbert-Austausch & Zwei-Seiten-Freigabe
 
+> **Aktueller Prüfbericht (zur Prüfung freigegeben, nicht zum Veröffentlichen):** `WERKBERT_AUSWERTUNG_2026-12-27.md` — Raw-Link: https://raw.githubusercontent.com/moyolenkins-lgtm/werkbert-uebergabe/main/WERKBERT_AUSWERTUNG_2026-12-27.md
+
 > **Trennungs- & Sicherheitsregel (feste Vorgabe, strikt):**
 > 1. **Strikte Projekttrennung:** Werkbert und Xeon Park (sowie alle übrigen internen Projekte/Gleise) bleiben strikt getrennt. **Keine internen Projektdaten, internen Teamstrukturen oder privaten Infos aus Xeon Park** dürfen in dieses öffentliche Werkbert-Repo.
 > 2. **Datenregel:** Ausschließlich öffentliche Quellen/Herstellerdaten und fiktive Beispiele/Werkstücke. Keine Kundendaten, keine Tokens, keine Passwörter.

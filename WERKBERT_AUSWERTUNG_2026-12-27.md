@@ -1,6 +1,6 @@
 # Werkbert · Zusammengefasste Prüfungs-Auswertung (2026-12-27)
 
-- **Status:** `Entwurf · Wartet auf X3-Go & Zwei-Seiten-Freigabe`
+- **Status:** `Zur Prüfung freigegeben (X3-Go am 2026-12-27) — NICHT zum Veröffentlichen; reine Gegenprüfung (weder CI noch Werkbert werden geändert)`
 - **Geltungsbereich:** Ausschließlich öffentliche Seiten von `werkbert.de` und fiktive Beispielwerte (**keine Kundendaten, keine internen Xeon-Park-Daten**).
 - **CI-Grundsatz:** Das bestehende ehrliche Werkstatt-CI (Fakten-Optik, Prüfzeitpunkte, Netto-/Brutto-Transparenz, GTINs, technische Skizzen) bleibt **100 % unverändert**.
 
@@ -111,6 +111,6 @@
 ---
 
 ## Freigabe-Gate für diesen Bericht
-- [ ] **X3-Go (Freigabe dieses Berichts):** Offen *(wartet auf X3s Go)*
+- [x] **X3-Go (Freigabe zur Prüfung — nicht zur Veröffentlichung):** Erteilt am 2026-12-27 *(Lot ändert weder CI noch Werkbert, reine Gegenprüfung)*
 - [ ] **Gegenprüfung / Freigabe Lot (Barneys KI):** Offen
 - [ ] **Übernahme ins Zielprojekt (Mensch: X3 / Barney / Cody Morgenstern):** Offen
