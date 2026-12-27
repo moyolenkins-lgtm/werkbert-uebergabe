@@ -110,7 +110,18 @@
 
 ---
 
+## 8. Gegenprüfung Lot & verfeinerter Testplan (X3-Vorgabe, 2026-12-27)
+
+- **Bestätigt durch Lot:** `Schnittdaten` und `Zeitvergleich` fehlen in der Hauptnavigation (`„Projekt planen“` bleibt unverändert); Zeitvergleich ohne Preis ermöglichen + Euro-Break-even nur mit bestätigtem Preis oder klar markiertem eigenem Rechenwert + fachlich gleicher Arbeitsgang für Vergleichspaare.
+- **Verfeinerter Testplan (X3-Vorgabe):**
+  1. **Akku-Block:** Erst per Browser-Test / Reproduktion sauber ausarbeiten, **nicht** sofort fixen.
+  2. **Vor- & Zurücknavigation:** Vor- und Zurücknavigation auf der Seite gezielt mitprüfen bzw. korrigieren.
+  3. **Erster Vorschau-Test:** **„Rechner“ ins Hauptmenü**, dann einen konkreten **Fräsfall** (*Werkstoff → Schnittdaten → Losgröße*) ohne doppelte Eingaben durchspielen — **Mobil und Desktop als getrennte Aufgaben** (1. Rechner finden · 2. Werkstückkriterien eingeben & Modelle vergleichen) plus Redirect-Check für `/drehmaschine` und `/drehmaschinen/`.
+  4. **CI- & Live-Schutz:** **Keine Neuerungen an CI oder Live-Seite** — reine Vorschau-Prüfung.
+
+---
+
 ## Freigabe-Gate für diesen Bericht
 - [x] **X3-Go (Freigabe zur Prüfung — nicht zur Veröffentlichung):** Erteilt am 2026-12-27 *(Lot ändert weder CI noch Werkbert, reine Gegenprüfung)*
-- [ ] **Gegenprüfung / Freigabe Lot (Barneys KI):** Offen
+- [x] **Gegenprüfung Lot (Barneys KI):** Eingegangen am 2026-12-27 *(reine Prüfung, keine Änderungen an Repo/Live-Seite)*
 - [ ] **Übernahme ins Zielprojekt (Mensch: X3 / Barney / Cody Morgenstern):** Offen
