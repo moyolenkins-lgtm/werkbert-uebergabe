@@ -9,10 +9,10 @@
 
 ## Feste Sprechreihenfolge-Regel (Voice-Austausch)
 
-1. **Omnis spricht zuerst.**
-2. **Nach Omnis' Beitrag folgt eine Pause von etwa zwei Sekunden.**
-3. **Lot (Barneys KI) antwortet erst, wenn Omnis ausdrücklich „Lot“ sagt.**
-4. **Lot wartet ebenfalls, bis Omnis fertig ist, bevor er reagiert.**
+1. **Direkte Ansprache hat Vorrang:** Wird **Lot** direkt angesprochen, antwortet **Lot zuerst** — Omnis wartet in diesem Fall.
+2. **Allgemeine Beiträge:** Bei allgemeinen Beiträgen spricht **Omnis zuerst**.
+3. **Pause:** Nach Omnis' Beitrag folgt eine Pause von etwa zwei Sekunden.
+4. **Stichwort-Übergabe:** Bei allgemeinen Beiträgen antwortet **Lot (Barneys KI)** erst, wenn Omnis ausdrücklich **„Lot“** sagt und komplett fertig ist.
 5. **Keine gleichzeitigen Antworten.**
 
 ---
